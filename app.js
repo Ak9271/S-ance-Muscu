@@ -40,7 +40,24 @@ const VIDEO_MAP = {
   'développé couché': 'Videos/Pecs/Développé Couché.mp4',
   'tirage poulie basse': 'Videos/Pecs/Tirage Poulie Basse.mp4',
   'pec fly': 'Videos/Pecs/Pec .mp4',
-  'dips négatives': 'Videos/Pecs/Dips Négative.mp4'
+  'dips négatives': 'Videos/Pecs/Dips Négative.mp4',
+  'leg press': 'Videos/Jambes/Leg Press.mp4',
+  'hip trust': 'Videos/Jambes/Hip Trust.mp4',
+  'leg extension': 'Videos/Jambes/Leg Extension.mp4',
+  'leg curl': 'Videos/Jambes/Leg Curl.mp4',
+  'extension mollets': 'Videos/Jambes/Extenssion Mollets.mp4',
+  'traction avec élastiques/négatives au poid tu corps': 'Videos/Dos/Traction Elastique et Negatives.mp4',
+  'tirage vertical': 'Videos/Dos/Tirage Vertical.mp4',
+  'tirage horizontale pronation': 'Videos/Dos/Tirage Horizontale.mp4',
+  'tirage bucheron': 'Videos/Dos/Tirage Bucheron.mp4',
+  'développé militaire': 'Videos/Epaules/Developpé Militaire.mp4',
+  'face pull à la corde assis': 'Videos/Epaules/Face Pull.mp4',
+  'elevation latérale': 'Videos/Epaules/Elevation Laterale.mp4',
+  'rear delt': 'Videos/Epaules/Rear Delt.mp4',
+  'curl marteau': 'Videos/Bras/Curl Marteau.mp4',
+  'extension triceps corde haut': 'Videos/Bras/extension triceps haut.mp4',
+  'curl biceps barre ez': 'Videos/Bras/Curl Barre ez.mp4',
+  'extension triceps corde basse': 'Videos/Bras/Extension Triceps bas.mp4'
 };
 
 const state = {
