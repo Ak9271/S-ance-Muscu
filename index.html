@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#08080a">
+  <title>Mon Programme — 7 Jours</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div class="brand-text">
+            <h1>MON PROGRAMME</h1>
+            <span class="brand-sub">Programme sur 7 jours</span>
+          </div>
+        </div>
+        <button type="button" class="view-all-btn" id="viewAllBtn" aria-pressed="false">Tout voir</button>
+      </div>
+      <nav class="day-nav" id="dayNav" aria-label="Jours du programme"></nav>
+    </header>
+    <main class="content" id="content" aria-live="polite"></main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
